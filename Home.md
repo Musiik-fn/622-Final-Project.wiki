@@ -1,1 +1,1 @@
-Welcome to the 622-Final-Project wiki!
+https://github.com/Musiik-fn/622-Final-Project/wiki/Task-1-%E2%80%90-Linear-and-Binary-Search
