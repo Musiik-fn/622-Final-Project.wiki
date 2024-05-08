@@ -252,7 +252,7 @@ The spiking behavior likely is related to a certain point in the recursive stack
 # Discussion 
 For a program like this, recursion is not necessarily a good solution. Recursion is great at repetitive operations in which the present part of a sequence depends on a previous one. This operation is iterative in nature, we simply calculate by continuous grouping, arithmetic, and aggregations.
 
-However, we do believe the recursion would be useful in the CLV formula with retention rates and/or churn rates. Because customer loyalty tends to decrease over time, retention rates are used in some applications of CLV. This rate represents the probability that a customer will continue to purchase within a period, and therefore, the summation for CLV becomes slightly more complicated. 
+However, it may be that recursion could be useful in the CLV formula with retention rates and/or churn rates. Because customer loyalty tends to decrease over time, retention rates are used in some applications of CLV. This rate represents the probability that a customer will continue to purchase within a period, and therefore, the summation for CLV becomes slightly more complicated. 
 
 
 # Conclusion 
