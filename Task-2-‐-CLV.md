@@ -151,7 +151,7 @@ def getCLV_Iterative():
 
 ### Function: `getMetricsRecursive(data, customerList, index=0, results=None)`
 **Description:**  
-Recursively calculates sales metrics such as average order quantities, lifespan, total profit, and profit margin. This function processes customers one at a time recursively, accumulating results. This function, unlike it's iterative counterpart, has some arguments. These arguments are essential in the iterative function because we will increment our `index` after each recursive call, and that `index` points to which customer to calculate metrics for within the `customerList`. 
+Recursively calculates sales metrics such as average order quantities, lifespan, total profit, and profit margin. This function processes customers one at a time recursively, accumulating results. This function, unlike it's iterative counterpart, has some arguments. These arguments are essential in this recursive function because we will increment our `index` after each recursive call, and that `index` points to which customer to calculate metrics for within the `customerList`. 
 
 Our base case is when the `index` value is equal to or greater than the length of the `customerList`. At this point, we have the program calculuate the aggregate means similar to the iterative function. 
 
