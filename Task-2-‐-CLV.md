@@ -47,7 +47,7 @@ $$ \text{CLV} = \text{Mean Profit Per Order} \times \left( \frac{\text{Mean Orde
 ## Programming
 
 Our program follows a simple function design and we adhered to the practice of one function does one thing. Below is the design flow chart:
-![Function Design Flow Chart](Task2_Functions_Flow.svg)
+![Function Design Flow Chart](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%202/Task2_Functions_Flow.svg)
 
 This document will not detail the `SQL` or helper DB API functions. If you wish to see details related to them, see their source code here: ([GitHub](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%202/Task2.py))
 
