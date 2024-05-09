@@ -3,5 +3,5 @@
 
 [Task 1](https://github.com/Musiik-fn/622-Final-Project/wiki/Task-1-%E2%80%90-Linear-and-Binary-Search)
 
-[Task 2](https://github.com/Musiik-fn/622-Final-Project/wiki/Task-2-%E2%80%90-CLV)
+[Task 2 Report](https://github.com/Musiik-fn/622-Final-Project/wiki/Task-2-%E2%80%90-CLV)
 
