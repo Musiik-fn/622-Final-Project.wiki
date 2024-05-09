@@ -233,12 +233,18 @@ def getCLV_Recursive(metrics):
     return avg_profit_per_order * avg_order_frequency * avg_lifespan_years
 ```
 ---
+## Testing and Validation
+
+We used our connected data base as our testing case. Our sales data table looks like the following: 
+
+![Sales Data Table Image](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%202/sales_data%20table%20image.png)
+
 Both versions of the code above produce the same results:
 ```Python
 Recursive CLV: 441.03293932693344     
 Iterative CLV: 441.03293932693344
 ```
-
+You can run this yourself by executing the `Task2.py` file.
 
 # Results 
 Remark: The code related to the performance analysis can be found here: ([GitHub](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%202/Task2Performance.ipynb))
