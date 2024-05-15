@@ -30,3 +30,25 @@ When calling the function, the Linear Search Recursive function calls 128 times 
 
 **Memory Usage**  
 As far as memory usage is concerned, Binary Search Iterative methods peak at 208.89 mebibytes of storage space with increased increments of 2.72 mebibytes from the starting point to the peak memory usage (Figure 7). Comparatively, Linear Search Iterative peak memory output is
+
+ 205.58 mebibytes with increments of 0.09 mebibytes (Figure 8). Additionally, peak memory values and increments for Linear Search Recursive are as follows: 206.16 mebibytes and 0.58 mebibytes (Figure 9). For Binary Search Recursive, memory usage peaks at 206.03 mebibytes with increments of 0.47 mebibytes (Figure 10). From these results, it can be determined that Linear Search Iterative methods have the lowest memory usage and smallest increments.
+
+### Discussion
+#### Algorithm Efficiency and Use Cases
+**Linear Search:**  
+**Pros:** Easy to use and efficient with tiny or unsorted datasets.  
+**Cons:** Low efficiency with an O(n) average time complexity on big datasets.  
+**Use Cases:** Best utilized in situations when there is little to no data sorting and infrequent searches.
+
+**Binary Search:**  
+**Pros:** Time complexity of O(log n) on sorted lists is highly efficient.  
+**Cons:** Needs sorted input; maintaining a sorted dataset requires more time or resources.  
+**Use Cases:** Optimal for large, sorted datasets that are retrieved quickly enough to justify the overhead of maintaining the list sorted.
+
+**Practical Considerations**  
+Practically speaking, an application's performance can be greatly impacted by the search algorithm selection. For example, situations where the data is not frequently searched and has an unpredictable order may be better suited for linear search. On the other hand, in systems where retrieving data is a routine task, binary search provides significant speed gains that support the necessity of preserving a sorted order.
+
+### Conclusion
+Based on the analysis above, it can be determined that overall Binary Iterative Search algorithms outperform the other approaches when comparing execution times, function calling abilities, and iterations completed. However, it is important to note that considering only memory usage, linear iterative search algorithms are the most efficient.
+
+---
