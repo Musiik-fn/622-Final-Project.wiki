@@ -57,7 +57,6 @@ def getUserInputs():
             return userList, userInt
         except ValueError as e:
             print(f"Error: Could not convert a value into an integer, please try again. Error: {e}")
-
 ```
 
 ### Errors and Exceptions
@@ -75,13 +74,19 @@ Binary and linear search techniques are implemented both recursively and iterati
 
 - **Binary Search (Iterative and Recursive)**: In the iterative variant (`binarySearchIterative()`), the boundaries are adjusted depending on comparisons with the center element, therefore repeatedly halving the search space. The `binarySearchRecursive()` recursive version does the same thing by calling itself with different boundaries depending on whether the target is more or less than the middle element. The list must be sorted for both binary search methods to work, and this is checked using the formula `sorted(userList) == userList`.
 
-# Performance Results
+# Performance Results (source code for performance testing ![here](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/Task1Performance.ipynb)
 To evaluate the performance of each algorithm, metrics such as execution time and memory usages are taken into consideration.
 
-**(Figure 1)**  
+**(Figure 1)**
+
+![Figure 1](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/fig1.png)
+
 In the graph above it is shown that the linear iterative search function performs significantly worse than the other algorithms when it comes to execution time.
 
-**(Figure 2)**  
+**(Figure 2)**
+
+![Figure 2](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/fig2.png)
+
 **Execution Times**  
 When considering each algorithm on a case-by-case basis with distinct parameters, it can be observed that there is the most amount variation of execution time when there are only ten cases, seen in Configuration 1, with some variation in the linear iterative method spiking at the first test case with 3 seconds, then increasing in execution speed as the program continues. Linear recursive methods initially reduce from six seconds to under one second within the first two cases, however, continue to increase and decrease at an exponential rate as the program continues. Both binary iterative and binary recursive maintain lower execution times as the algorithm continues, with execution times of under one second each. As the number of cases and size increases, binary iterative and binary recursive continue to significantly outperform the linear versions of the algorithms, remaining well below the 50 microsecond threshold (Configuration 4).
 
@@ -100,11 +105,11 @@ As far as memory usage is concerned, Binary Search Iterative methods peak at 208
 ## Algorithm Efficiency and Use Cases
 **Linear Search:**  
 **Pros:** Easy to use and efficient with tiny or unsorted datasets.  
-**Cons:** Low efficiency with an O(n) average time complexity on big datasets.  
+**Cons:** Low efficiency with an $O(n)$ average time complexity on big datasets.  
 **Use Cases:** Best utilized in situations when there is little to no data sorting and infrequent searches.
 
 **Binary Search:**  
-**Pros:** Time complexity of O(log n) on sorted lists is highly efficient.  
+**Pros:** Time complexity of $O(\log{n})$ on sorted lists is highly efficient.  
 **Cons:** Needs sorted input; maintaining a sorted dataset requires more time or resources.  
 **Use Cases:** Optimal for large, sorted datasets that are retrieved quickly enough to justify the overhead of maintaining the list sorted.
 
