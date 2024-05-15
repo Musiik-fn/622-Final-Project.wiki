@@ -5,3 +5,5 @@
 
 [Task 2 Report](https://github.com/Musiik-fn/622-Final-Project/wiki/Task-2-%E2%80%90-CLV)
 
+[Task 3 Report (PDF)](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%203/Task3_ReportPDF.pdf)
+
