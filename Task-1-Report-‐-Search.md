@@ -76,7 +76,7 @@ Binary and linear search techniques are implemented both recursively and iterati
 
 # Performance Results 
 To evaluate the performance of each algorithm, metrics such as execution time and memory usages are taken into consideration.
-(source code for performance testing ![here](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/Task1Performance.ipynb)
+(source code for performance testing [here](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/Task1Performance.ipynb))
 
 
 **(Figure 1)**
