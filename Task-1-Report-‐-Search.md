@@ -1,7 +1,3 @@
-Here's your text formatted with Markdown:
-
----
-
 ### Introduction
 According to Panos Louridas, author of _Algorithms_, algorithms are about doing something in a specific way, following some kind of steps or sequence. These steps may include a selection that determines which steps to follow, and can be put into a loop or iteration, where they are executed repeatedly to achieve a certain result (Louridas). To be considered a good algorithm, programmers must consider the time complexity, CPU utilization, scalability, and efficiency of the algorithm’s design. Additionally, an algorithm must significantly reduce the operational costs associated with its design and implementation. Time complexity and algorithms are deemed important due to their problem-solving capabilities, automation, optimization, and innovation. This report will detail the development of Python programs that implement recursive and non-recursive versions of linear and binary search algorithms that will allow for user input for a list and the item the algorithm will be searching for. Furthermore, the performances of these two different approaches to the algorithm’s design will be compared against one another across multiple dimensions to gain an understanding of which is the superior option.
 
