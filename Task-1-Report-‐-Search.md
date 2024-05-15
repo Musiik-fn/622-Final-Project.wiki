@@ -93,6 +93,9 @@ In the graph above it is shown that the linear iterative search function perform
 When considering each algorithm on a case-by-case basis with distinct parameters, it can be observed that there is the most amount variation of execution time when there are only ten cases, seen in Configuration 1, with some variation in the linear iterative method spiking at the first test case with 3 seconds, then increasing in execution speed as the program continues. Linear recursive methods initially reduce from six seconds to under one second within the first two cases, however, continue to increase and decrease at an exponential rate as the program continues. Both binary iterative and binary recursive maintain lower execution times as the algorithm continues, with execution times of under one second each. As the number of cases and size increases, binary iterative and binary recursive continue to significantly outperform the linear versions of the algorithms, remaining well below the 50 microsecond threshold (Configuration 4).
 
 **Linear vs Binary Iterations**  
+
+![Figure 3](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/fig3.png)
+
 Comparison between the linear and binary search algorithms can be seen in the graph above. From this graph it can be determined that for each test case for both linear and binary searches, the binary iterative search method is more efficient as it requires fewer iterations compared to the linear iterative search algorithm.
 
 **Function Calls**  
