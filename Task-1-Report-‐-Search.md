@@ -74,8 +74,10 @@ Binary and linear search techniques are implemented both recursively and iterati
 
 - **Binary Search (Iterative and Recursive)**: In the iterative variant (`binarySearchIterative()`), the boundaries are adjusted depending on comparisons with the center element, therefore repeatedly halving the search space. The `binarySearchRecursive()` recursive version does the same thing by calling itself with different boundaries depending on whether the target is more or less than the middle element. The list must be sorted for both binary search methods to work, and this is checked using the formula `sorted(userList) == userList`.
 
-# Performance Results (source code for performance testing ![here](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/Task1Performance.ipynb)
+# Performance Results 
 To evaluate the performance of each algorithm, metrics such as execution time and memory usages are taken into consideration.
+(source code for performance testing ![here](https://github.com/Musiik-fn/622-Final-Project/blob/main/Task%201/Task1Performance.ipynb)
+
 
 **(Figure 1)**
 
