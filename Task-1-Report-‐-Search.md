@@ -1,11 +1,12 @@
-### Introduction
+# Introduction
 According to Panos Louridas, author of _Algorithms_, algorithms are about doing something in a specific way, following some kind of steps or sequence. These steps may include a selection that determines which steps to follow, and can be put into a loop or iteration, where they are executed repeatedly to achieve a certain result (Louridas). To be considered a good algorithm, programmers must consider the time complexity, CPU utilization, scalability, and efficiency of the algorithm’s design. Additionally, an algorithm must significantly reduce the operational costs associated with its design and implementation. Time complexity and algorithms are deemed important due to their problem-solving capabilities, automation, optimization, and innovation. This report will detail the development of Python programs that implement recursive and non-recursive versions of linear and binary search algorithms that will allow for user input for a list and the item the algorithm will be searching for. Furthermore, the performances of these two different approaches to the algorithm’s design will be compared against one another across multiple dimensions to gain an understanding of which is the superior option.
 
-### Methodology
-#### Handling User Input
+# Methodology
+## Handling User Input
 The user is first asked for two pieces of information by the script: a target integer and a list of integers to search for the target. This interaction is managed by the function `getUserInputs()`. By providing an exit option during input collection, the method makes the user experience more seamless by terminating if the user enters an empty string at any time. A list comprehension is used to split the integers that the user enters and turn them into a list. It also handles removing any extra spaces. Running search algorithms requires this user input, and the function makes sure all inputs are valid integers by managing exceptions and clearly indicating invalid inputs with error messages.
 
-## getUserInputs
+---
+### Function: `getUserInputs()`
 
 This function handles user interactions to gather two types of inputs: a target integer and a list of integers from the user, where the list is used to search for the target integer.
 
@@ -35,17 +36,16 @@ else:
 ### Notes
 - This function is designed to be used in interactive environments where user input can be provided via standard input (like a console or terminal).
 - The function uses a loop to ensure that user input is valid before proceeding to process or return the data.
-
 ---
 
-#### Using Search Algorithms in Practice
+## Using Search Algorithms in Practice
 Binary and linear search techniques are implemented both recursively and iteratively in the code:
 
 - **Linear Search (Iterative and Recursive)**: Until the target is located or the list is exhausted, the iterative version (`linearSearchIterative()`) sequentially goes through each element of the list. The recursive variant, `linearSearchRecursive()`, calls itself with a decreased list size (excluding the first entry) until the target is located or the list is exhausted.
 
 - **Binary Search (Iterative and Recursive)**: In the iterative variant (`binarySearchIterative()`), the boundaries are adjusted depending on comparisons with the center element, therefore repeatedly halving the search space. The `binarySearchRecursive()` recursive version does the same thing by calling itself with different boundaries depending on whether the target is more or less than the middle element. The list must be sorted for both binary search methods to work, and this is checked using the formula `sorted(userList) == userList`.
 
-#### Performance Results
+# Performance Results
 To evaluate the performance of each algorithm, metrics such as execution time and memory usages are taken into consideration.
 
 **(Figure 1)**  
@@ -66,8 +66,8 @@ As far as memory usage is concerned, Binary Search Iterative methods peak at 208
 
  205.58 mebibytes with increments of 0.09 mebibytes (Figure 8). Additionally, peak memory values and increments for Linear Search Recursive are as follows: 206.16 mebibytes and 0.58 mebibytes (Figure 9). For Binary Search Recursive, memory usage peaks at 206.03 mebibytes with increments of 0.47 mebibytes (Figure 10). From these results, it can be determined that Linear Search Iterative methods have the lowest memory usage and smallest increments.
 
-### Discussion
-#### Algorithm Efficiency and Use Cases
+# Discussion
+## Algorithm Efficiency and Use Cases
 **Linear Search:**  
 **Pros:** Easy to use and efficient with tiny or unsorted datasets.  
 **Cons:** Low efficiency with an O(n) average time complexity on big datasets.  
@@ -81,7 +81,7 @@ As far as memory usage is concerned, Binary Search Iterative methods peak at 208
 **Practical Considerations**  
 Practically speaking, an application's performance can be greatly impacted by the search algorithm selection. For example, situations where the data is not frequently searched and has an unpredictable order may be better suited for linear search. On the other hand, in systems where retrieving data is a routine task, binary search provides significant speed gains that support the necessity of preserving a sorted order.
 
-### Conclusion
+# Conclusion
 Based on the analysis above, it can be determined that overall Binary Iterative Search algorithms outperform the other approaches when comparing execution times, function calling abilities, and iterations completed. However, it is important to note that considering only memory usage, linear iterative search algorithms are the most efficient.
 
 ---
