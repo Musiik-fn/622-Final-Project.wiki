@@ -5,6 +5,39 @@ According to Panos Louridas, author of _Algorithms_, algorithms are about doing 
 #### Handling User Input
 The user is first asked for two pieces of information by the script: a target integer and a list of integers to search for the target. This interaction is managed by the function `getUserInputs()`. By providing an exit option during input collection, the method makes the user experience more seamless by terminating if the user enters an empty string at any time. A list comprehension is used to split the integers that the user enters and turn them into a list. It also handles removing any extra spaces. Running search algorithms requires this user input, and the function makes sure all inputs are valid integers by managing exceptions and clearly indicating invalid inputs with error messages.
 
+## getUserInputs
+
+This function handles user interactions to gather two types of inputs: a target integer and a list of integers from the user, where the list is used to search for the target integer.
+
+### Returns
+- **tuple**: Returns a tuple `(userList, userInt)` where `userList` is a list of integers provided by the user and `userInt` is the target integer. Returns `None` if the user exits the function by entering an empty string.
+
+### Behavior
+- The function first prompts the user to enter an integer they would like to search for. If the user enters an empty string at this prompt, the function exits and returns `None`.
+- If the entered string is not a valid integer, the function prints an error message and prompts the user to enter the integer again.
+- After obtaining a valid integer, the function then asks the user to enter a list of integers, separated by commas. This prompt includes a reminder of the target integer.
+- If the user enters an empty string at this list prompt, the function prints a message indicating no input was received and exits, returning `None`.
+- The function checks that each element in the provided comma-separated list can be converted to an integer. If an element cannot be converted, an error message is displayed, and the user is prompted to re-enter the entire list.
+
+### Example Usage
+```python
+userList, userInt = getUserInputs()
+if userList is not None and userInt is not None:
+    print("List:", userList)
+    print("Target Integer:", userInt)
+else:
+    print("User exited the input process.")
+```
+
+### Errors and Exceptions
+- **ValueError**: If conversion of the target integer or any integer in the list fails, it catches a `ValueError`, prints a relevant error message with details, and asks for the input again.
+
+### Notes
+- This function is designed to be used in interactive environments where user input can be provided via standard input (like a console or terminal).
+- The function uses a loop to ensure that user input is valid before proceeding to process or return the data.
+
+---
+
 #### Using Search Algorithms in Practice
 Binary and linear search techniques are implemented both recursively and iteratively in the code:
 
