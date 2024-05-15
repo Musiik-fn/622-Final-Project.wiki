@@ -20,14 +20,42 @@ This function handles user interactions to gather two types of inputs: a target 
 - If the user enters an empty string at this list prompt, the function prints a message indicating no input was received and exits, returning `None`.
 - The function checks that each element in the provided comma-separated list can be converted to an integer. If an element cannot be converted, an error message is displayed, and the user is prompted to re-enter the entire list.
 
-### Example Usage
+### Source Code
 ```python
-userList, userInt = getUserInputs()
-if userList is not None and userInt is not None:
-    print("List:", userList)
-    print("Target Integer:", userInt)
-else:
-    print("User exited the input process.")
+def getUserInputs():
+    """A function which will handle getting the inputs from the user: a list of integers. 
+    
+    Returns:
+    - userList, userInt
+    
+    Entering an empty string will exit the function.
+    """
+    while True:
+        userIntergerInput = input('Enter the integer you would like to search for: ')
+        if userIntergerInput == "":
+            return None
+        try: 
+            userInt = int(userIntergerInput)
+            break
+        except ValueError as er:
+            print(f'Error: Could not convert the target into an integer, please try again. Error: {er}')
+    
+    while True:
+        input_string = input(f"Enter elements separated by commas. Your target is {userInt}: ")
+
+        # exit user input function
+        if input_string.strip() == "":
+            print("No input received. Exiting function.")
+            return None  
+        
+        # handle string to list conversion. checks that each element is an int
+        input_list = input_string.split(',')
+        try:
+            userList = [int(element.strip()) for element in input_list]
+            return userList, userInt
+        except ValueError as e:
+            print(f"Error: Could not convert a value into an integer, please try again. Error: {e}")
+
 ```
 
 ### Errors and Exceptions
